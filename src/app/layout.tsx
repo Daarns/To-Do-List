@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   verification: {
-    google: "f3eec9c3d448ee2a",
+    google: "OmrY2HnRVEQ46-M9XPbV2cxu7vkrMwk_U6tichOvoPw",
   },
   robots: {
     index: true,
