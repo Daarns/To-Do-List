@@ -32,6 +32,11 @@ export const metadata: Metadata = {
   verification: {
     google: "OmrY2HnRVEQ46-M9XPbV2cxu7vkrMwk_U6tichOvoPw",
   },
+  icons: {
+    icon: "/images/logo/daarn.png",
+    shortcut: "/images/logo/daarn.png",
+    apple: "/images/logo/daarn.png",
+  },
   robots: {
     index: true,
     follow: true,
