@@ -33,9 +33,15 @@ export const SITE_IMAGE_ALT =
   "Playful Tasks landing page preview showing a to-do list and kanban board by Daarn and Nandana Aruna Apta Baswara.";
 
 export function getSiteUrl(): URL {
+  const productionFallbackUrl = "https://playful-task.vercel.app";
+
   const siteUrl =
     process.env.NEXT_PUBLIC_SITE_URL ??
-    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "http://localhost:3000");
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : process.env.VERCEL_URL
+        ? `https://${process.env.VERCEL_URL}`
+        : productionFallbackUrl);
 
   return new URL(siteUrl);
 }
